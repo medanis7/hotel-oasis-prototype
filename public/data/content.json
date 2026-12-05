@@ -252,10 +252,10 @@
           "fr": "Une suite ouverte sur les toits et le désert, avec un salon de repos et une terrasse privative.",
           "ar": "جناح يطل على السطوح والصحراء، مع صالة للراحة وشرفة خاصة."
         },
-        "image": "/images/stock/terrace-arches-desert-view.jpg",
+        "image": "/images/stock/riad-courtyard-greenery.jpg",
         "imageAlt": {
-          "fr": "Terrasse à arcs ouverte sur la plaine désertique",
-          "ar": "شرفة بأقواس تطل على السهل الصحراوي"
+          "fr": "Patio du riad planté de palmiers et de verdure",
+          "ar": "فناء الرياض المزروع بالنخيل والمساحات الخضراء"
         },
         "features": [
           { "fr": "Salon séparé", "ar": "صالة منفصلة" },
@@ -567,10 +567,10 @@
         "size": "normal"
       },
       {
-        "src": "/images/stock/terrace-arches-desert-view.jpg",
-        "alt": { "fr": "Terrasse à arcs ouverte sur la plaine désertique", "ar": "شرفة بأقواس تطل على السهل الصحراوي" },
-        "caption": { "fr": "La terrasse des arcs", "ar": "شرفة الأقواس" },
-        "category": "maison",
+        "src": "/images/stock/taghit-dunes-sunset-algeria.jpg",
+        "alt": { "fr": "Dunes dorées au coucher du soleil", "ar": "كثبان ذهبية عند غروب الشمس" },
+        "caption": { "fr": "Les dunes de Taghit au crépuscule", "ar": "كثبان تغيت عند الغسق" },
+        "category": "desert",
         "size": "tall"
       },
       {
@@ -603,10 +603,10 @@
       "fr": "Écrivez-nous vos dates, le nombre de voyageurs et ce que vous aimeriez vivre. Nous vous répondrons avec les disponibilités et les conseils d'accès.",
       "ar": "أرسل لنا تواريخك وعدد المسافرين وما ترغب في تجربته. سنرد عليك بالتوفر وإرشادات الوصول."
     },
-    "image": "/images/stock/terrace-arches-desert-view.jpg",
+    "image": "/images/stock/hotel-courtyard-pool.jpg",
     "imageAlt": {
-      "fr": "Terrasse à arcs ouverte sur la plaine désertique",
-      "ar": "شرفة بأقواس تطل على السهل الصحراوي"
+      "fr": "Cour intérieure de l'hôtel et piscine entourée de palmiers",
+      "ar": "فناء الفندق الداخلي والمسبح المحاط بالنخيل"
     },
     "emailLabel": { "fr": "Email", "ar": "البريد الإلكتروني" },
     "addressLabel": { "fr": "Adresse", "ar": "العنوان" },
