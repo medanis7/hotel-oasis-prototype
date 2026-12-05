@@ -1,0 +1,692 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "updated": "2026-12-05",
+    "defaultLang": "fr",
+    "languages": ["fr", "ar"]
+  },
+  "seo": {
+    "title": {
+      "fr": "Hôtel Oasis — Boutique-hôtel & spa à Biskra, aux portes du Sahara",
+      "ar": "فندق واحة — فندق بوتيك وسبا في بسكرة عند أبواب الصحراء"
+    },
+    "description": {
+      "fr": "Boutique-hôtel et spa à Biskra : patio ombragé, piscine, hammam de mosaïque et table des oasis. Une halte intime au cœur de la palmeraie, aux portes du Sahara.",
+      "ar": "فندق بوتيك وسبا في بسكرة: فناء ظليل، مسبح، حمّام من الفسيفساء ومائدة الواحة. محطة حميمة وسط بستان النخيل، عند أبواب الصحراء."
+    },
+    "keywords": "hôtel Biskra, boutique-hôtel Algérie, spa hammam Biskra, désert Sahara, palmeraie, séjour Biskra",
+    "ogImage": "/images/stock/hotel-courtyard-pool.jpg",
+    "themeColor": "#1C3A31"
+  },
+  "brand": {
+    "name": "Hôtel Oasis",
+    "nameAr": "فندق واحة",
+    "shortName": "Oasis",
+    "monogram": "O",
+    "city": { "fr": "Biskra, Algérie", "ar": "بسكرة، الجزائر" },
+    "region": { "fr": "Reine des Zibans", "ar": "عروس الزيبان" },
+    "tagline": {
+      "fr": "Boutique-hôtel & spa aux portes du Sahara",
+      "ar": "فندق بوتيك وسبا عند أبواب الصحراء"
+    },
+    "email": "contact@hotel-oasis-example.dz"
+  },
+  "ui": {
+    "nav": {
+      "hotel": { "fr": "L'Hôtel", "ar": "الفندق" },
+      "rooms": { "fr": "Chambres", "ar": "الغرف" },
+      "spa": { "fr": "Spa & Hammam", "ar": "السبا والحمّام" },
+      "dining": { "fr": "La Table", "ar": "المائدة" },
+      "experiences": { "fr": "Expériences", "ar": "التجارب" },
+      "gallery": { "fr": "Galerie", "ar": "المعرض" },
+      "contact": { "fr": "Contact", "ar": "اتصل بنا" }
+    },
+    "actions": {
+      "book": { "fr": "Réserver", "ar": "احجز" },
+      "discover": { "fr": "Découvrir la maison", "ar": "اكتشف البيت" },
+      "enquire": { "fr": "Demander la disponibilité", "ar": "استفسر عن التوفر" },
+      "write": { "fr": "Nous écrire", "ar": "راسلنا" },
+      "menu": { "fr": "Ouvrir le menu", "ar": "فتح القائمة" },
+      "close": { "fr": "Fermer", "ar": "إغلاق" },
+      "send": { "fr": "Envoyer la demande", "ar": "إرسال الطلب" },
+      "all": { "fr": "Tout", "ar": "الكل" },
+      "prev": { "fr": "Image précédente", "ar": "الصورة السابقة" },
+      "next": { "fr": "Image suivante", "ar": "الصورة التالية" },
+      "backToTop": { "fr": "Retour en haut", "ar": "العودة إلى الأعلى" }
+    },
+    "labels": {
+      "from": { "fr": "À partir de", "ar": "ابتداءً من" },
+      "onRequest": { "fr": "sur demande", "ar": "حسب الطلب" },
+      "perNight": { "fr": "la nuit", "ar": "الليلة" },
+      "rate": { "fr": "Tarif", "ar": "السعر" },
+      "viewAll": { "fr": "Voir la galerie", "ar": "عرض المعرض" },
+      "of": { "fr": "sur", "ar": "من" },
+      "loading": { "fr": "Chargement…", "ar": "جارٍ التحميل…" }
+    },
+    "form": {
+      "name": { "fr": "Nom & prénom", "ar": "الاسم الكامل" },
+      "email": { "fr": "Votre email", "ar": "بريدك الإلكتروني" },
+      "arrival": { "fr": "Arrivée", "ar": "الوصول" },
+      "departure": { "fr": "Départ", "ar": "المغادرة" },
+      "guests": { "fr": "Voyageurs", "ar": "عدد المسافرين" },
+      "message": { "fr": "Votre message", "ar": "رسالتك" },
+      "note": {
+        "fr": "Votre messagerie s'ouvrira avec la demande pré-remplie. Aucune donnée n'est stockée sur ce site.",
+        "ar": "سيُفتح تطبيق البريد لديك مع الطلب مُعبّأً. لا تُخزَّن أي بيانات على هذا الموقع."
+      },
+      "toast": {
+        "fr": "Votre messagerie va s'ouvrir avec votre demande.",
+        "ar": "سيُفتح تطبيق البريد مع طلبك."
+      }
+    },
+    "misc": {
+      "scroll": { "fr": "Faire défiler", "ar": "مرّر للأسفل" },
+      "draftBadge": { "fr": "Aperçu du brouillon local", "ar": "معاينة المسودة المحلية" },
+      "viewPublished": { "fr": "Voir la version publiée", "ar": "عرض النسخة المنشورة" },
+      "admin": { "fr": "Espace propriétaire", "ar": "مساحة المالك" },
+      "error": {
+        "fr": "Le contenu n'a pas pu être chargé. Merci de rafraîchir la page.",
+        "ar": "تعذّر تحميل المحتوى. يرجى تحديث الصفحة."
+      }
+    }
+  },
+  "hero": {
+    "eyebrow": { "fr": "Biskra · Reine des Zibans", "ar": "بسكرة · عروس الزيبان" },
+    "title": { "fr": "Aux portes", "ar": "بوابة" },
+    "titleAccent": { "fr": "du Sahara", "ar": "الصحراء" },
+    "subtitle": {
+      "fr": "Un boutique-hôtel au cœur de la palmeraie : cours fraîches, hammam de mosaïque et lumière dorée sur les dunes.",
+      "ar": "فندق بوتيك في قلب بستان النخيل: أفنية ظليلة، حمّام من الفسيفساء وضوء ذهبي على الكثبان."
+    },
+    "image": "/images/stock/hotel-courtyard-pool.jpg",
+    "imageAlt": {
+      "fr": "Cour intérieure d'un hôtel avec piscine turquoise et arcs mauresques",
+      "ar": "فناء داخلي لفندق بمسبح فيروزي وأقواس أندلسية"
+    },
+    "primaryCta": { "fr": "Réserver votre séjour", "ar": "احجز إقامتك" },
+    "secondaryCta": { "fr": "Découvrir la maison", "ar": "اكتشف البيت" },
+    "facts": [
+      {
+        "label": { "fr": "La maison", "ar": "البيت" },
+        "value": { "fr": "Un patio, une piscine, un hammam", "ar": "فناء ومسبح وحمّام" }
+      },
+      {
+        "label": { "fr": "Le lieu", "ar": "المكان" },
+        "value": { "fr": "Biskra, aux portes du Sahara", "ar": "بسكرة، عند أبواب الصحراء" }
+      },
+      {
+        "label": { "fr": "La table", "ar": "المائدة" },
+        "value": { "fr": "Dattes, menthe & épices du Ziban", "ar": "تمر ونعناع وتوابل الزيبان" }
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": { "fr": "La maison", "ar": "البيت" },
+    "title": { "fr": "Une halte intime au cœur de la palmeraie", "ar": "محطة حميمة وسط بستان النخيل" },
+    "lead": {
+      "fr": "À Biskra, aux portes du Sahara, l'Hôtel Oasis est une halte intime au cœur de la palmeraie. Ici, l'hospitalité saharienne se vit dans les détails : une cour fraîche à l'ombre des palmiers, une piscine qui reflète le ciel, un hammam de mosaïque, une table généreuse aux parfums de dattes, de menthe et d'épices.",
+      "ar": "في بسكرة، عند أبواب الصحراء، يشكّل فندق واحة محطة حميمة وسط بساتين النخيل. ضيافة صحراوية أصيلة تُعاش في التفاصيل: فناء ظليل، مسبح يعكس السماء، حمّام تقليدي مزيّن بالفسيفساء، ومائدة كريمة بعبق التمر والنعناع والتوابل."
+    },
+    "body": [
+      {
+        "fr": "Derrière une façade de pierre claire, la maison s'ouvre sur un patio où l'eau et l'ombre composent un climat à part. Les arcs se répètent, le tadelakt garde la fraîcheur, et le parfum du jasmin accompagne les pas.",
+        "ar": "خلف واجهة من الحجر الفاتح، ينفتح البيت على فناء تتشكّل فيه الماء والظل مناخًا خاصًا. تتكرّر الأقواس، ويحفظ التادلاكت البرودة، ويعبق عطر الياسمين في الممرّات."
+      },
+      {
+        "fr": "La maison se veut un point de départ autant qu'un refuge : la palmeraie à deux pas, les dunes à l'horizon, et, le soir, la lumière qui tombe sur le sable comme une nappe de miel.",
+        "ar": "البيت محطّة انطلاق وملاذ في آن: بستان النخيل على بعد خطوات، والكثبان في الأفق، وفي المساء يسقط الضوء على الرمل كأنه شريط من العسل."
+      },
+      {
+        "fr": "Ici, l'hospitalité saharienne n'est pas une formule. C'est un thé versé lentement, une table dressée sans hâte, une chambre préparée pour que le voyage se repose.",
+        "ar": "هنا ليست الضيافة الصحراوية صيغة جاهزة، بل شاي يُسكب على مهل، ومائدة تُهيّأ دون عجلة، وغرفة تُعدّ لترتاح الرحلة."
+      }
+    ],
+    "quote": {
+      "text": {
+        "fr": "Le désert n'est pas un vide : c'est une manière lente de regarder.",
+        "ar": "الصحراء ليست فراغًا، بل طريقة بطيئة للنظر."
+      },
+      "source": { "fr": "Carnet de la maison", "ar": "دفتر البيت" }
+    },
+    "image": "/images/stock/desert-oasis-palm-water.jpg",
+    "imageAlt": {
+      "fr": "Oasis de palmiers au bord d'une eau claire",
+      "ar": "واحة نخيل على حافة ماء صافٍ"
+    },
+    "imageSecondary": "/images/stock/hotel-heritage-courtyard.jpg",
+    "imageSecondaryAlt": {
+      "fr": "Cour d'un hôtel de pierre aux façades sculptées",
+      "ar": "فناء فندق حجري بواجهات منقوشة"
+    },
+    "pillars": [
+      {
+        "number": "I",
+        "title": { "fr": "La maison", "ar": "البيت" },
+        "text": {
+          "fr": "Arcs, tadelakt et bois clair : une architecture pensée pour la fraîcheur.",
+          "ar": "أقواس وتادلاكت وخشب فاتح: عمارة صُمّمت من أجل البرودة."
+        }
+      },
+      {
+        "number": "II",
+        "title": { "fr": "Le jardin", "ar": "الحديقة" },
+        "text": {
+          "fr": "Palmiers, jasmin et bassin : la palmeraie comme prolongement du patio.",
+          "ar": "نخيل وياسمين وحوض ماء: البستان امتداد للفناء."
+        }
+      },
+      {
+        "number": "III",
+        "title": { "fr": "Le rituel", "ar": "الطقس" },
+        "text": {
+          "fr": "Hammam, gommage au sucre de datte, thé à la menthe versé haut.",
+          "ar": "حمّام، تقشير بسكر التمر، وشاي بالنعناع يُسكب من علٍ."
+        }
+      },
+      {
+        "number": "IV",
+        "title": { "fr": "L'horizon", "ar": "الأفق" },
+        "text": {
+          "fr": "Les dunes à l'aube, le silence du désert au crépuscule.",
+          "ar": "الكثبان عند الفجر، وصمت الصحراء عند الغسق."
+        }
+      }
+    ]
+  },
+  "rooms": {
+    "eyebrow": { "fr": "Chambres & Suites", "ar": "الغرف والأجنحة" },
+    "title": { "fr": "Des chambres comme des refuges", "ar": "غرف كأنها ملاذات" },
+    "intro": {
+      "fr": "Trois atmosphères, un même souci du calme : lin de coton, lumière tamisée et ouvertures sur le jardin ou le désert.",
+      "ar": "ثلاث أجواء وعناية واحدة بالهدوء: كتان قطني، وضوء خفيف، ونوافذ تطل على الحديقة أو الصحراء."
+    },
+    "priceNote": {
+      "fr": "Tarifs et disponibilités communiqués sur demande.",
+      "ar": "الأسعار والتوفر تُرسل حسب الطلب."
+    },
+    "items": [
+      {
+        "name": { "fr": "Chambre Palmier", "ar": "غرفة النخلة" },
+        "subtitle": { "fr": "Vue jardin · pour deux", "ar": "إطلالة على الحديقة · لشخصين" },
+        "description": {
+          "fr": "Une chambre lumineuse ouverte sur la palmeraie, entre lin de coton et bois patiné.",
+          "ar": "غرفة مشرقة تطل على بستان النخيل، بين الكتان القطني والخشب العتيق."
+        },
+        "image": "/images/stock/suite-bedroom-warm.jpg",
+        "imageAlt": {
+          "fr": "Chambre chaleureuse, tête de lit capitonnée et lampe de laiton",
+          "ar": "غرفة دافئة بظهر سرير مبطّن ومصباح نحاسي"
+        },
+        "features": [
+          { "fr": "Lit double", "ar": "سرير مزدوج" },
+          { "fr": "Salle d'eau en tadelakt", "ar": "حمّام تادلاكت" },
+          { "fr": "Terrasse ombragée", "ar": "شرفة ظليلة" },
+          { "fr": "Climatisation", "ar": "تكييف" }
+        ],
+        "price": { "fr": "Sur demande", "ar": "حسب الطلب" }
+      },
+      {
+        "name": { "fr": "Chambre Ziban", "ar": "غرفة الزيبان" },
+        "subtitle": { "fr": "Vue patio · pour deux", "ar": "إطلالة على الفناء · لشخصين" },
+        "description": {
+          "fr": "Un refuge discret sur le patio, avec un bureau, une lumière douce et le bruit de l'eau.",
+          "ar": "ملاذ هادئ على الفناء، بمكتب وضوء ناعم وهمس الماء."
+        },
+        "image": "/images/stock/suite-bedroom-twin-lamps.jpg",
+        "imageAlt": {
+          "fr": "Chambre élégante éclairée par deux lampes de chevet",
+          "ar": "غرفة أنيقة يضيئها مصباحان جانبيان"
+        },
+        "features": [
+          { "fr": "Lits jumeaux ou lit double", "ar": "سريران مفردان أو سرير مزدوج" },
+          { "fr": "Coin bureau", "ar": "زاوية مكتب" },
+          { "fr": "Accès direct au patio", "ar": "وصول مباشر إلى الفناء" },
+          { "fr": "Climatisation", "ar": "تكييف" }
+        ],
+        "price": { "fr": "Sur demande", "ar": "حسب الطلب" }
+      },
+      {
+        "name": { "fr": "Suite Saharienne", "ar": "الجناح الصحراوي" },
+        "subtitle": { "fr": "Terrasse privative · pour deux ou trois", "ar": "شرفة خاصة · لشخصين أو ثلاثة" },
+        "description": {
+          "fr": "Une suite ouverte sur les toits et le désert, avec un salon de repos et une terrasse privative.",
+          "ar": "جناح يطل على السطوح والصحراء، مع صالة للراحة وشرفة خاصة."
+        },
+        "image": "/images/stock/terrace-arches-desert-view.jpg",
+        "imageAlt": {
+          "fr": "Terrasse à arcs ouverte sur la plaine désertique",
+          "ar": "شرفة بأقواس تطل على السهل الصحراوي"
+        },
+        "features": [
+          { "fr": "Salon séparé", "ar": "صالة منفصلة" },
+          { "fr": "Terrasse privative", "ar": "شرفة خاصة" },
+          { "fr": "Vue dégagée sur le désert", "ar": "إطلالة مفتوحة على الصحراء" },
+          { "fr": "Climatisation", "ar": "تكييف" }
+        ],
+        "price": { "fr": "Sur demande", "ar": "حسب الطلب" }
+      }
+    ]
+  },
+  "spa": {
+    "eyebrow": { "fr": "Spa & Hammam", "ar": "السبا والحمّام" },
+    "title": { "fr": "Le rituel de l'eau et de la vapeur", "ar": "طقس الماء والبخار" },
+    "intro": {
+      "fr": "Sous les voûtes de mosaïque, le temps ralentit. Le hammam de la maison reprend les gestes anciens : vapeur, gommage, huile tiède, puis le repos au patio.",
+      "ar": "تحت أقواس الفسيفساء يتباطأ الوقت. يعيد حمّام البيت الحركات القديمة: بخار، تقشير، زيت دافئ، ثم راحة في الفناء."
+    },
+    "image": "/images/stock/hammam-mosaic-bathhouse.jpg",
+    "imageAlt": {
+      "fr": "Hammam aux mosaïques dorées et bancs de marbre",
+      "ar": "حمّام بفسيفساء ذهبية ومقاعد رخامية"
+    },
+    "imageSecondary": "/images/stock/spa-massage-therapy.jpg",
+    "imageSecondaryAlt": {
+      "fr": "Massage relaxant aux huiles dans une cabine de spa",
+      "ar": "تدليك مريح بالزيوت في غرفة سبا"
+    },
+    "rituals": [
+      {
+        "number": "01",
+        "title": { "fr": "La vapeur", "ar": "البخار" },
+        "text": {
+          "fr": "Le hammam de mosaïque, chauffé doucement, ouvre les pores et dénoue les épaules.",
+          "ar": "حمّام الفسيفساء، المُدفّأ على مهل، يفتح المسام ويُرخي الكتفين."
+        },
+        "note": { "fr": "Sur rendez-vous", "ar": "بموعد مسبق" }
+      },
+      {
+        "number": "02",
+        "title": { "fr": "Le gommage", "ar": "التقشير" },
+        "text": {
+          "fr": "Sucre de datte, huile d'olive et eau tiède : la peau retrouve sa lumière.",
+          "ar": "سكر التمر وزيت الزيتون والماء الدافئ: يستعيد الجلد إشراقه."
+        },
+        "note": { "fr": "Formule sur demande", "ar": "صيغة حسب الطلب" }
+      },
+      {
+        "number": "03",
+        "title": { "fr": "Le massage", "ar": "التدليك" },
+        "text": {
+          "fr": "Pressions lentes aux huiles parfumées, dans une cabine tamisée.",
+          "ar": "ضغطات بطيئة بزيوت عطرية، في غرفة خافتة الضوء."
+        },
+        "note": { "fr": "Sur rendez-vous", "ar": "بموعد مسبق" }
+      },
+      {
+        "number": "04",
+        "title": { "fr": "Le repos", "ar": "الراحة" },
+        "text": {
+          "fr": "Après l'eau, un patio, un thé à la menthe et le silence de la maison.",
+          "ar": "بعد الماء، فناء وشاي بالنعناع وصمت البيت."
+        },
+        "note": { "fr": "À savourer sans hâte", "ar": "تُستحسن بلا عجلة" }
+      }
+    ],
+    "note": {
+      "fr": "Les soins se réservent avant votre arrivée, par email ou à la réception.",
+      "ar": "تُحجز العلاجات قبل وصولك، عبر البريد أو في الاستقبال."
+    },
+    "cta": { "fr": "Réserver un soin", "ar": "احجز علاجًا" }
+  },
+  "dining": {
+    "eyebrow": { "fr": "La Table", "ar": "المائدة" },
+    "title": { "fr": "La table des oasis", "ar": "مائدة الواحات" },
+    "intro": {
+      "fr": "Une cuisine algérienne et méditerranéenne, simple et généreuse, où les dattes du Ziban rencontrent l'huile d'olive, la menthe fraîche et les épices douces.",
+      "ar": "مطبخ جزائري ومتوسطي، بسيط وكريم، يلتقي فيه تمر الزيبان بزيت الزيتون والنعناع الطازج والتوابل الناعمة."
+    },
+    "image": "/images/stock/restaurant-dining-room.jpg",
+    "imageAlt": {
+      "fr": "Salle de restaurant chaleureuse dressée pour le service",
+      "ar": "قاعة مطعم دافئة مهيّأة للخدمة"
+    },
+    "imageSecondary": "/images/stock/couscous-traditional.jpg",
+    "imageSecondaryAlt": {
+      "fr": "Couscous aux légumes servi dans un plat traditionnel",
+      "ar": "كسكس بالخضار في طبق تقليدي"
+    },
+    "imageTertiary": "/images/stock/moroccan-tagine.jpg",
+    "imageTertiaryAlt": {
+      "fr": "Tajine de légumes colorés aux épices",
+      "ar": "طاجين خضار ملوّن بالتوابل"
+    },
+    "menu": [
+      {
+        "tag": { "fr": "Le matin", "ar": "الصباح" },
+        "name": { "fr": "Petit-déjeuner au patio", "ar": "فطور في الفناء" },
+        "description": {
+          "fr": "Pain maison, dattes, miel, huile d'olive et thé à la menthe.",
+          "ar": "خبز منزلي، تمر، عسل، زيت زيتون وشاي بالنعناع."
+        }
+      },
+      {
+        "tag": { "fr": "La maison", "ar": "البيت" },
+        "name": { "fr": "Couscous des oasis", "ar": "كسكس الواحات" },
+        "description": {
+          "fr": "Semoule roulée, légumes du jardin, pois chiches et bouillon parfumé.",
+          "ar": "سميد مفتول، خضار الحديقة، حمّص ومرق معطّر."
+        }
+      },
+      {
+        "tag": { "fr": "Végétarien", "ar": "نباتي" },
+        "name": { "fr": "Tajine de légumes", "ar": "طاجين الخضار" },
+        "description": {
+          "fr": "Carottes, courgettes et épices douces, mijotés lentement.",
+          "ar": "جزر وكوسا وتوابل ناعمة، تُطهى على نار هادئة."
+        }
+      },
+      {
+        "tag": { "fr": "Douceurs", "ar": "الحلويات" },
+        "name": { "fr": "Dattes & amandes", "ar": "تمر ولوز" },
+        "description": {
+          "fr": "Pâtisseries aux dattes et aux amandes, servies avec un café.",
+          "ar": "حلويات بالتمر واللوز، تُقدّم مع القهوة."
+        }
+      }
+    ],
+    "note": {
+      "fr": "Menus et horaires communiqués à la réservation. Régimes particuliers sur demande.",
+      "ar": "القوائم والمواعيد تُرسل عند الحجز. أنظمة غذائية خاصة حسب الطلب."
+    },
+    "cta": { "fr": "Réserver une table", "ar": "احجز طاولة" }
+  },
+  "interlude": {
+    "text": {
+      "fr": "Le soir, la lumière tombe sur le sable comme une nappe de miel.",
+      "ar": "في المساء، يسقط الضوء على الرمل كأنه شريط من العسل."
+    },
+    "source": { "fr": "Biskra, heure dorée", "ar": "بسكرة، الساعة الذهبية" },
+    "image": "/images/stock/sahara-desert-dunes-algeria.jpg",
+    "imageAlt": {
+      "fr": "Dunes orange du Sahara sous un ciel clair",
+      "ar": "كثبان صحراوية برتقالية تحت سماء صافية"
+    }
+  },
+  "experiences": {
+    "eyebrow": { "fr": "Expériences", "ar": "التجارب" },
+    "title": { "fr": "Le désert, à votre rythme", "ar": "الصحراء على إيقاعك" },
+    "intro": {
+      "fr": "Quelques idées de sorties autour de Biskra, à composer avec la maison : une aube sur les dunes, une heure de caravane, une journée dans les oasis.",
+      "ar": "بعض أفكار الرحلات حول بسكرة، تُنسّق مع البيت: فجر على الكثبان، ساعة مع قافلة، ويوم في الواحات."
+    },
+    "note": {
+      "fr": "Excursions organisées sur demande, selon la saison et la météo.",
+      "ar": "تُنظَّم الرحلات حسب الطلب، وفق الموسم والطقس."
+    },
+    "items": [
+      {
+        "tag": { "fr": "Aube", "ar": "الفجر" },
+        "name": { "fr": "L'aube sur les dunes", "ar": "الفجر على الكثبان" },
+        "description": {
+          "fr": "Partir avant le jour pour voir le sable changer de couleur, loin des routes.",
+          "ar": "الانطلاق قبل النهار لرؤية الرمل يغيّر لونه، بعيدًا عن الطرق."
+        },
+        "image": "/images/stock/sahara-desert-dunes-algeria.jpg",
+        "imageAlt": {
+          "fr": "Dunes orange du Sahara sous un ciel clair",
+          "ar": "كثبان صحراوية برتقالية تحت سماء صافية"
+        }
+      },
+      {
+        "tag": { "fr": "Soirée", "ar": "المساء" },
+        "name": { "fr": "La caravane du soir", "ar": "قافلة المساء" },
+        "description": {
+          "fr": "Une heure de dromadaire au coucher du soleil, au rythme lent du désert.",
+          "ar": "ساعة على ظهر الجمل عند الغروب، على إيقاع الصحراء البطيء."
+        },
+        "image": "/images/stock/camel-caravan-sunset.jpg",
+        "imageAlt": {
+          "fr": "Caravane de dromadaires sur les dunes au crépuscule",
+          "ar": "قافلة جمال على الكثبان عند الغسق"
+        }
+      },
+      {
+        "tag": { "fr": "Demi-journée", "ar": "نصف يوم" },
+        "name": { "fr": "Dans la palmeraie", "ar": "في بستان النخيل" },
+        "description": {
+          "fr": "Marcher entre les parcelles, rencontrer les jardiniers et goûter les dattes de saison.",
+          "ar": "المشي بين القطع الزراعية، لقاء الجنائنيين وتذوّق تمر الموسم."
+        },
+        "image": "/images/stock/biskra-oasis-palm-grove.jpg",
+        "imageAlt": {
+          "fr": "Palmeraie et falaises rouges près de Biskra",
+          "ar": "بستان نخيل وجروف حمراء قرب بسكرة"
+        }
+      },
+      {
+        "tag": { "fr": "Journée", "ar": "يوم كامل" },
+        "name": { "fr": "El Kantara & Sidi Okba", "ar": "القنطرة وسيدي عقبة" },
+        "description": {
+          "fr": "La gorge, l'oasis et la mémoire des lieux : une journée de routes courtes et de haltes fraîches.",
+          "ar": "المضيق والواحة وذاكرة المكان: يوم من الطرق القصيرة والمحطات الظليلة."
+        },
+        "image": "/images/stock/desert-oasis-palm-water.jpg",
+        "imageAlt": {
+          "fr": "Oasis de palmiers au bord d'une eau claire",
+          "ar": "واحة نخيل على حافة ماء صافٍ"
+        }
+      },
+      {
+        "tag": { "fr": "Soirée", "ar": "المساء" },
+        "name": { "fr": "La nuit étoilée", "ar": "ليلة النجوم" },
+        "description": {
+          "fr": "S'éloigner de la lumière, s'allonger sur une couverture et laisser le ciel faire le reste.",
+          "ar": "الابتعاد عن الضوء، والاستلقاء على بطانية وترك السماء تفعل الباقي."
+        },
+        "image": "/images/stock/taghit-dunes-sunset-algeria.jpg",
+        "imageAlt": {
+          "fr": "Dunes au coucher du soleil",
+          "ar": "كثبان عند غروب الشمس"
+        }
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": { "fr": "Galerie", "ar": "المعرض" },
+    "title": { "fr": "Fragments de la maison", "ar": "لمحات من البيت" },
+    "intro": {
+      "fr": "Quelques images de l'oasis : architecture, matières, désert et table.",
+      "ar": "صور من الواحة: عمارة، مواد، صحراء ومائدة."
+    },
+    "filters": [
+      { "id": "all", "label": { "fr": "Tout", "ar": "الكل" } },
+      { "id": "maison", "label": { "fr": "La maison", "ar": "البيت" } },
+      { "id": "desert", "label": { "fr": "Désert", "ar": "الصحراء" } },
+      { "id": "bienetre", "label": { "fr": "Bien-être", "ar": "العافية" } },
+      { "id": "saveurs", "label": { "fr": "Saveurs", "ar": "المذاقات" } }
+    ],
+    "items": [
+      {
+        "src": "/images/stock/hotel-courtyard-pool.jpg",
+        "alt": { "fr": "Cour intérieure avec piscine turquoise et arcs mauresques", "ar": "فناء داخلي بمسبح فيروزي وأقواس أندلسية" },
+        "caption": { "fr": "Le patio et sa piscine", "ar": "الفناء ومسبحه" },
+        "category": "maison",
+        "size": "wide"
+      },
+      {
+        "src": "/images/stock/hammam-mosaic-bathhouse.jpg",
+        "alt": { "fr": "Hammam aux mosaïques dorées et bancs de marbre", "ar": "حمّام بفسيفساء ذهبية ومقاعد رخامية" },
+        "caption": { "fr": "Le hammam de mosaïque", "ar": "حمّام الفسيفساء" },
+        "category": "bienetre",
+        "size": "tall"
+      },
+      {
+        "src": "/images/stock/sahara-desert-dunes-algeria.jpg",
+        "alt": { "fr": "Dunes orange du Sahara sous un ciel clair", "ar": "كثبان صحراوية برتقالية تحت سماء صافية" },
+        "caption": { "fr": "Les dunes à l'aube", "ar": "الكثبان عند الفجر" },
+        "category": "desert",
+        "size": "wide"
+      },
+      {
+        "src": "/images/stock/suite-bedroom-warm.jpg",
+        "alt": { "fr": "Chambre chaleureuse, tête de lit capitonnée et lampe de laiton", "ar": "غرفة دافئة بظهر سرير مبطّن ومصباح نحاسي" },
+        "caption": { "fr": "Chambre Palmier", "ar": "غرفة النخلة" },
+        "category": "maison",
+        "size": "normal"
+      },
+      {
+        "src": "/images/stock/couscous-traditional.jpg",
+        "alt": { "fr": "Couscous aux légumes servi dans un plat traditionnel", "ar": "كسكس بالخضار في طبق تقليدي" },
+        "caption": { "fr": "Le couscous du jardin", "ar": "كسكس الحديقة" },
+        "category": "saveurs",
+        "size": "normal"
+      },
+      {
+        "src": "/images/stock/camel-caravan-sunset.jpg",
+        "alt": { "fr": "Caravane de dromadaires sur les dunes au crépuscule", "ar": "قافلة جمال على الكثبان عند الغسق" },
+        "caption": { "fr": "La caravane du soir", "ar": "قافلة المساء" },
+        "category": "desert",
+        "size": "normal"
+      },
+      {
+        "src": "/images/stock/riad-courtyard-greenery.jpg",
+        "alt": { "fr": "Patio verdoyant et bassin décoratif", "ar": "فناء أخضر وحوض مائي مزخرف" },
+        "caption": { "fr": "L'ombre du patio", "ar": "ظل الفناء" },
+        "category": "maison",
+        "size": "normal"
+      },
+      {
+        "src": "/images/stock/spa-massage-therapy.jpg",
+        "alt": { "fr": "Massage relaxant aux huiles dans une cabine de spa", "ar": "تدليك مريح بالزيوت في غرفة سبا" },
+        "caption": { "fr": "Le massage aux huiles", "ar": "التدليك بالزيوت" },
+        "category": "bienetre",
+        "size": "normal"
+      },
+      {
+        "src": "/images/stock/biskra-oasis-palm-grove.jpg",
+        "alt": { "fr": "Palmeraie et falaises rouges près de Biskra", "ar": "بستان نخيل وجروف حمراء قرب بسكرة" },
+        "caption": { "fr": "La palmeraie de Biskra", "ar": "بستان نخيل بسكرة" },
+        "category": "desert",
+        "size": "wide"
+      },
+      {
+        "src": "/images/stock/restaurant-dining-room.jpg",
+        "alt": { "fr": "Salle de restaurant chaleureuse dressée pour le service", "ar": "قاعة مطعم دافئة مهيّأة للخدمة" },
+        "caption": { "fr": "La salle de la Table", "ar": "قاعة المائدة" },
+        "category": "saveurs",
+        "size": "normal"
+      },
+      {
+        "src": "/images/stock/terrace-arches-desert-view.jpg",
+        "alt": { "fr": "Terrasse à arcs ouverte sur la plaine désertique", "ar": "شرفة بأقواس تطل على السهل الصحراوي" },
+        "caption": { "fr": "La terrasse des arcs", "ar": "شرفة الأقواس" },
+        "category": "maison",
+        "size": "tall"
+      },
+      {
+        "src": "/images/stock/moroccan-tagine.jpg",
+        "alt": { "fr": "Tajine de légumes colorés aux épices", "ar": "طاجين خضار ملوّن بالتوابل" },
+        "caption": { "fr": "Le tajine de légumes", "ar": "طاجين الخضار" },
+        "category": "saveurs",
+        "size": "normal"
+      },
+      {
+        "src": "/images/stock/hotel-heritage-courtyard.jpg",
+        "alt": { "fr": "Cour d'un hôtel de pierre aux façades sculptées", "ar": "فناء فندق حجري بواجهات منقوشة" },
+        "caption": { "fr": "La pierre et l'ombre", "ar": "الحجر والظل" },
+        "category": "maison",
+        "size": "normal"
+      },
+      {
+        "src": "/images/stock/desert-oasis-palm-water.jpg",
+        "alt": { "fr": "Oasis de palmiers au bord d'une eau claire", "ar": "واحة نخيل على حافة ماء صافٍ" },
+        "caption": { "fr": "L'eau de l'oasis", "ar": "ماء الواحة" },
+        "category": "desert",
+        "size": "normal"
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": { "fr": "Contact & Accès", "ar": "الاتصال والوصول" },
+    "title": { "fr": "Parlons de votre séjour", "ar": "لنتحدث عن إقامتك" },
+    "intro": {
+      "fr": "Écrivez-nous vos dates, le nombre de voyageurs et ce que vous aimeriez vivre. Nous vous répondrons avec les disponibilités et les conseils d'accès.",
+      "ar": "أرسل لنا تواريخك وعدد المسافرين وما ترغب في تجربته. سنرد عليك بالتوفر وإرشادات الوصول."
+    },
+    "image": "/images/stock/terrace-arches-desert-view.jpg",
+    "imageAlt": {
+      "fr": "Terrasse à arcs ouverte sur la plaine désertique",
+      "ar": "شرفة بأقواس تطل على السهل الصحراوي"
+    },
+    "emailLabel": { "fr": "Email", "ar": "البريد الإلكتروني" },
+    "addressLabel": { "fr": "Adresse", "ar": "العنوان" },
+    "address": {
+      "fr": "Biskra, Algérie — adresse exacte communiquée à la confirmation.",
+      "ar": "بسكرة، الجزائر — يُرسل العنوان الدقيق عند التأكيد."
+    },
+    "phoneLabel": { "fr": "Téléphone", "ar": "الهاتف" },
+    "phone": {
+      "fr": "À confirmer",
+      "ar": "سيُعلن قريبًا"
+    },
+    "transferLabel": { "fr": "Transferts & excursions", "ar": "النقل والرحلات" },
+    "transfer": {
+      "fr": "Organisés sur demande, depuis Biskra ou votre point d'arrivée.",
+      "ar": "تُنظَّم حسب الطلب، من بسكرة أو نقطة وصولك."
+    },
+    "mapNote": {
+      "fr": "Plan et itinéraire communiqués à la confirmation de votre séjour.",
+      "ar": "الخريطة والمسار يُرسلان عند تأكيد الإقامة."
+    },
+    "formTitle": { "fr": "Demande de séjour", "ar": "طلب إقامة" },
+    "faqTitle": { "fr": "Bon à savoir", "ar": "معلومات مفيدة" },
+    "faq": [
+      {
+        "q": { "fr": "Comment réserver ?", "ar": "كيف أحجز؟" },
+        "a": {
+          "fr": "Écrivez-nous par email avec vos dates et le nombre de voyageurs. Nous vous répondrons avec les disponibilités et les modalités.",
+          "ar": "راسلنا عبر البريد الإلكتروني بتواريخك وعدد المسافرين. سنرد بالتوفر وطريقة الحجز."
+        }
+      },
+      {
+        "q": { "fr": "Quelles langues parle-t-on ?", "ar": "ما اللغات المتاحة؟" },
+        "a": {
+          "fr": "Français et arabe à la réception ; d'autres langues selon l'équipe présente.",
+          "ar": "الفرنسية والعربية في الاستقبال؛ ولغات أخرى حسب الفريق الحاضر."
+        }
+      },
+      {
+        "q": { "fr": "Venez-vous en famille ?", "ar": "هل نستقبل العائلات؟" },
+        "a": {
+          "fr": "Les familles sont les bienvenues. Précisez l'âge des enfants dans votre message pour que nous préparions la chambre.",
+          "ar": "العائلات موضع ترحيب. اذكر أعمار الأطفال في رسالتك لنُعدّ الغرفة."
+        }
+      },
+      {
+        "q": { "fr": "Comment rejoindre Biskra ?", "ar": "كيف أصل إلى بسكرة؟" },
+        "a": {
+          "fr": "Biskra est desservie par la route et par avion. Indiquez-nous votre point de départ, nous vous conseillerons le trajet.",
+          "ar": "يمكن الوصول إلى بسكرة بالطريق أو بالطائرة. أخبرنا بنقطة انطلاقك وسننصحك بالمسار."
+        }
+      },
+      {
+        "q": { "fr": "Et le stationnement ?", "ar": "وماذا عن موقف السيارات؟" },
+        "a": {
+          "fr": "Un stationnement est disponible à proximité ; précisez-le lors de la réservation.",
+          "ar": "يتوفر موقف قريب؛ يُرجى ذكره عند الحجز."
+        }
+      }
+    ]
+  },
+  "footer": {
+    "title": { "fr": "À bientôt à Biskra", "ar": "إلى اللقاء في بسكرة" },
+    "navTitle": { "fr": "Explorer", "ar": "استكشف" },
+    "contactTitle": { "fr": "Nous joindre", "ar": "للتواصل" },
+    "blurb": {
+      "fr": "Boutique-hôtel & spa au cœur de la palmeraie, aux portes du Sahara.",
+      "ar": "فندق بوتيك وسبا وسط بستان النخيل، عند أبواب الصحراء."
+    },
+    "legal": {
+      "fr": "© 2026 Hôtel Oasis — Biskra, Algérie. Tous droits réservés.",
+      "ar": "© 2026 فندق واحة — بسكرة، الجزائر. جميع الحقوق محفوظة."
+    },
+    "note": {
+      "fr": "Site de démonstration : tarifs, horaires et coordonnées à confirmer avant publication.",
+      "ar": "موقع عرض تجريبي: الأسعار والمواعيد وبيانات الاتصال تُؤكَّد قبل النشر."
+    },
+    "credit": {
+      "fr": "Photographies : Pexels",
+      "ar": "الصور: بيكسلز"
+    }
+  }
+}
